@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daryl Ann Demegillo - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo-circle">
+        <img src="logo.png" alt="Daryl Ann Demegillo logo" />
+      </div>
+      <div>
+        <h2>Daryl Ann Demegillo.</h2>
+        <span>Computer Science Student</span>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#page1" id="navHome" class="active">&#127968; Home</a>
+      <a href="#aboutBox" id="navAbout">About</a>
+      <a href="#skillsPanel" id="navSkills">Skills</a>
+      <a href="#contactBox" id="navContact">Contact</a>
+    </nav>
+
+    <a href="#contactBox" class="btn-primary">Contact Me</a>
+  </header>
+
+  <!-- Scrollable Portfolio Page -->
+  <div class="vertical-pages" id="verticalContainer">
+    
+    <!-- ================= PORTFOLIO ================= -->
+    <section id="page1" class="page-section">
+      <div class="hero-split">
+        <!-- Left Intro Text -->
+        <div class="hero-left">
+          <p class="portfolio-badge">&bull; COMPUTER SCIENCE PORTFOLIO</p>
+          <p class="greeting">Hello, I'm</p>
+          <h1 class="hero-name">Daryl Ann <span>Demegillo.</span></h1>
+          <p class="tagline">STUDENT DEVELOPER &bull; PROGRAMMER &bull; TECH ENTHUSIAST</p>
+          <p class="subtext">
+            Building knowledge through programming, creativity, and technology.
+            Interested in developing useful digital solutions.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#skillsPanel" class="btn-primary">Explore My Skills &rarr;</a>
+            <a href="#aboutBox" class="btn-outline">About Me</a>
+          </div>
+        </div>
+
+        <div id="skillsPanel" class="panel-box skills-panel">
+          <h3 class="section-title">My Technical Skills</h3>
+
+          <div class="carousel-wrapper">
+            <button id="prevBtn" class="arrow-btn arrow-left" aria-label="Previous Skill">&#10094;</button>
+
+            <div id="skillsCarousel" class="carousel-track">
+              <div class="skill-slide-card">
+                <div class="card-banner theme-cyan">
+                  WEB
+                  <span class="card-pill">1. Web Designer</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-index">01 / DESIGN &amp; UI</div>
+                  <h4>Web Designer</h4>
+                  <p>Creating modern, responsive, and visually appealing website layouts.</p>
+                </div>
+              </div>
+
+              <div class="skill-slide-card">
+                <div class="card-banner theme-blue">
+                  APP
+                  <span class="card-pill">2. App Maker</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-index">02 / MOBILE &amp; UI</div>
+                  <h4>App Maker</h4>
+                  <p>Designing and building user-friendly mobile and interactive applications.</p>
+                </div>
+              </div>
+
+              <div class="skill-slide-card">
+                <div class="card-banner theme-indigo">
+                  SYSTEM
+                  <span class="card-pill">3. Make System</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-index">03 / ARCHITECTURE</div>
+                  <h4>Make System</h4>
+                  <p>Developing complete, organized software and management systems.</p>
+                </div>
+              </div>
+
+              <div class="skill-slide-card">
+                <div class="card-banner theme-purple">
+                  CODE
+                  <span class="card-pill">4. Programmer</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-index">04 / DEVELOPMENT</div>
+                  <h4>Programmer</h4>
+                  <p>Writing clean code, solving logic problems, and building features.</p>
+                </div>
+              </div>
+
+              <div class="skill-slide-card">
+                <div class="card-banner theme-emerald">
+                  GAME DEV
+                  <span class="card-pill">5. Game Developer</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-index">05 / INTERACTIVE</div>
+                  <h4>Game Developer</h4>
+                  <p>Designing engaging 2D/3D gameplay mechanics, physics, and interactive worlds.</p>
+                </div>
+              </div>
+            </div>
+
+            <button id="nextBtn" class="arrow-btn arrow-right" aria-label="Next Skill">&#10095;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glowing Cyan-to-Magenta Divider Line -->
+      <div class="neon-divider"></div>
+
+      <div class="about-layout">
+        <div class="about-column">
+          <div id="aboutBox" class="about-panel">
+            <div class="avatar-ring">
+              <img src="profile1.jpg" alt="Profile Photo" />
+            </div>
+            <div class="about-info">
+              <h3 class="section-title">About Me</h3>
+              <p>
+                I am a Computer Science student passionate about software development, problem solving,
+                and exploring cutting-edge technologies. I enjoy learning new technologies and improving
+                my technical skills through hands-on projects.
+              </p>
+            </div>
+          </div>
+
+          <div id="contactBox" class="panel-box contact-panel">
+            <h3 class="section-title">Contact Me</h3>
+            <div class="contact-row">
+              <div class="contact-details">
+                <span>Let's connect! Feel free to reach out.</span>
+                <span>&#9993; ddemegillo@ssct.edu.ph</span>
+                <span>&#128205; Philippines</span>
+              </div>
+              <a href="#page1" class="btn-outline">&uarr; Back to Home</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="code-window">
+          <div class="window-header">
+            <span class="dot-red"></span>
+            <span class="dot-yellow"></span>
+            <span class="dot-green"></span>
+            <span class="file-name">my-portfolio.js</span>
+          </div>
+          <pre class="code-content"><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Daryl Ann Demegillo."</span>,
+  course: <span class="code-string">"BSCS"</span>,
+  skills: [
+    <span class="code-string">"Web Designer"</span>,
+    <span class="code-string">"App Maker"</span>,
+    <span class="code-string">"Make System"</span>,
+    <span class="code-string">"Programmer"</span>,
+    <span class="code-string">"Game Developer"</span>
+  ]
+};
+<span class="code-comment">// Always learning!</span></code></pre>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
